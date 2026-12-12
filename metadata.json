@@ -1,0 +1,8 @@
+{
+  "name": "GeometriLab 9 — Media Pembelajaran Transformasi Geometri",
+  "description": "Media Pembelajaran Interaktif (MPI) Matematika Kelas 9 materi Transformasi Geometri dengan simulasi 2D dan 3D, kuis, asesmen akhir, refleksi, dan integrasi Google Sheets.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
